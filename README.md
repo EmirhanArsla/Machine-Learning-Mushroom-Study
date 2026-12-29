@@ -1,3 +1,5 @@
+Türkçe | [English](README.en.md)
+
 # Mantar Veri Seti: Makine Öğrenmesi Algoritmalarının Karşılaştırılması
 
 UCI deposundaki mantar veri setinde (agaricus-lepiota) bir mantarın yenilebilir mi zehirli mi olduğunu tahmin eden altı algoritmanın karşılaştırması. Çalışma Google Colab'da hazırlandı: `Mashroom.ipynb`.
